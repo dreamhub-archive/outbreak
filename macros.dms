@@ -1,0 +1,4 @@
+macro
+	f return "Fire"
+	t return "Take"
+	space return "Say"

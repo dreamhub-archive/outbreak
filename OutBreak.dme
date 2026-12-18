@@ -1,0 +1,26 @@
+// DM Environment file for OutBreak.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "backup"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Items.dm"
+#include "main.dm"
+#include "mobs.dm"
+#include "procs.dm"
+#include "macros.dms"
+#include "backup\map.dmp"
+// END_INCLUDE
+
