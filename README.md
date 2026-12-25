@@ -17,7 +17,7 @@ Survivors scavenge weapons and wearable gear down to helmets, track an equipped 
 | **Contents** | 4 source files · 1 map · 42 icon sheets · 31 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/outbreak
+https://atomixentertainment.org/outbreak
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
